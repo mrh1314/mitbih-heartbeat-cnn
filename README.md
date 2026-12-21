@@ -1,4 +1,5 @@
 # Abnormal heartbeat detection on MIT-BIH (1D CNN)
+1D CNN for abnormal heartbeat (arrhythmia) detection on MIT-BIH: band-pass filter, beat cutting, RR features, 5-model ensemble, tested on unseen patients (inter-patient split). PyTorch, Google Colab.
 
 Ensemble of 5 1D CNNs that classifies heartbeats into N, S, V, F (AAMI classes), tested on 22 unseen patients (DS2).
 
