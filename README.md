@@ -17,3 +17,4 @@ A self-attention variant was also tested; it did not improve the results.
 2. Open `ECGDataTraning.ipynb` in Google Colab, choose a GPU runtime, and run the cells in order.
 
 Results are in `results/`.
+# mitbih-heartbeat-cnn
