@@ -1,0 +1,8 @@
+﻿,5 single models (mean ± std),ENSEMBLE (final model)
+macro-F1,0.531 ± 0.016,0.553
+N false alarms %,5.323 ± 2.144,3.339
+S recall,0.244 ± 0.052,0.265
+V recall,0.948 ± 0.010,0.955
+F recall,0.051 ± 0.054,0.018
+V precision,0.807 ± 0.020,0.880
+accuracy,0.914 ± 0.018,0.932

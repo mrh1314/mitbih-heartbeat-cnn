@@ -1,0 +1,8 @@
+﻿,CNN: 5 models (mean ± std),CNN + attention: 5 models (mean ± std),CNN ensemble,CNN + attention ensemble
+macro-F1,0.531 ± 0.016,0.504 ± 0.026,0.553,0.522
+N false alarms %,5.323 ± 2.144,5.692 ± 1.256,3.339,3.045
+S recall,0.244 ± 0.052,0.188 ± 0.072,0.265,0.175
+V recall,0.948 ± 0.010,0.933 ± 0.021,0.955,0.948
+F recall,0.051 ± 0.054,0.019 ± 0.016,0.018,0.005
+V precision,0.807 ± 0.020,0.753 ± 0.111,0.880,0.815
+accuracy,0.914 ± 0.018,0.907 ± 0.009,0.932,0.931
