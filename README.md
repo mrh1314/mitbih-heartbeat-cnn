@@ -17,3 +17,12 @@ A self-attention variant was also tested; it did not improve the results.
 2. Open `ECGDataTraning.ipynb` in Google Colab, choose a GPU runtime, and run the cells in order.
 
 Results are in `results/`.
+
+## Code style
+
+- **Language:** Python 3 with PyTorch. The whole project is one Colab notebook, `ECGDataTraning.ipynb`, run from top to bottom with one cell per step (setup, data preparation, training, saving results, attention variant).
+- **Naming:** `snake_case` for functions and variables, `CamelCase` for classes (`BeatNet`, `BeatNetAttn`), `UPPER_CASE` for constants.
+- **Formatting:** PEP 8, 4-space indentation, short lines.
+- **Reproducibility:** fixed seeds 0 to 4, one per model. Training settings (learning rate, batch size, epochs) are set at the top of the training cell.
+- **Paths:** data and results are read from and written to a Google Drive folder, so no absolute paths from a personal computer.
+- **Comments:** a short comment above each step saying what it does and why.
